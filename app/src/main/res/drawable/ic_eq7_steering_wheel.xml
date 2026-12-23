@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Sport Flat-Bottom Outer Rim -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M32,8 C18.7,8 8,18.7 8,32 C8,42.5 14.8,51.4 24,54.4 L40,54.4 C49.2,51.4 56,42.5 56,32 C56,18.7 45.3,8 32,8 Z" />
+    <!-- Center Airbag Hub -->
+    <path
+        android:fillColor="#33FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.2"
+        android:pathData="M24,31 C24,26.6 27.6,23 32,23 C36.4,23 40,26.6 40,31 C40,35.4 36.4,39 32,39 C27.6,39 24,35.4 24,31 Z" />
+    <!-- 3 Spokes -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M10,31 L24,31 M40,31 L54,31 M32,39 L32,54" />
+</vector>

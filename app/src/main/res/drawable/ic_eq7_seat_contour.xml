@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <!-- Ergonomic Headrest -->
+    <path
+        android:fillColor="#26FFFFFF"
+        android:strokeColor="#E2E8F0"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M24,14 C24,10 27,8 31,8 L36,8 C40,8 42,11 41,16 L39,24 C38,27 35,29 31,29 L27,29 C24,29 23,26 24,22 Z" />
+    <!-- Sculpted Backrest & Bolster -->
+    <path
+        android:fillColor="#22FFFFFF"
+        android:strokeColor="#E2E8F0"
+        android:strokeWidth="2.6"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:pathData="M26,33 L37,33 C41,33 44,36 44,41 L42,63 L69,63 C74,63 78,66 78,71 L78,74 C78,78 74,80 69,80 L30,80 C24,80 20,76 20,70 L21,40 C21,36 23,33 26,33 Z" />
+    <!-- Inner Lumbar Cushion Stitching -->
+    <path
+        android:strokeColor="#80CBD5E1"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:pathData="M31,41 L30,68 M37,69 L68,69" />
+    <!-- Base Rail -->
+    <path
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M24,86 L72,86 M34,80 L31,86 M62,80 L65,86" />
+</vector>

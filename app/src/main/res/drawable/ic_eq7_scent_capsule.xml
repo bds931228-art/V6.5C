@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Diffuser Capsule -->
+    <path android:fillColor="#2622D3EE" android:strokeColor="#22D3EE" android:strokeWidth="2.2"
+        android:pathData="M16,22 C16,19 18,17 21,17 L27,17 C30,17 32,19 32,22 L32,37 C32,40 30,42 27,42 L21,42 C18,42 16,40 16,37 Z" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="2.2" android:strokeLineCap="round"
+        android:pathData="M21,17 L21,13 L27,13 L27,17" />
+    <!-- Fragrance Mist Waves -->
+    <path android:strokeColor="#22D3EE" android:strokeWidth="2.0" android:strokeLineCap="round"
+        android:pathData="M19,10 C17,7 20,5 19,3 M24,9 C22,6 25,4 24,2 M29,10 C27,7 30,5 29,3" />
+</vector>

@@ -1,0 +1,2 @@
+-keep class com.chery.eq7.launcher.** { *; }
+-dontwarn org.maplibre.**

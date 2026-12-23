@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.CheryEQ7Launcher" parent="android:Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">#0C151C</item>
+        <item name="android:statusBarColor">#0C151C</item>
+        <item name="android:navigationBarColor">#0C151C</item>
+    </style>
+</resources>

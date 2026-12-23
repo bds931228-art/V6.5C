@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Windshield Arch -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M8,28 C16,18 32,18 40,28 L35,38 C28,33 20,33 13,38 Z" />
+    <!-- 3 Rising Warm Air Waves -->
+    <path android:strokeColor="#F59E0B" android:strokeWidth="2.2" android:strokeLineCap="round"
+        android:pathData="M18,32 C16,27 20,23 18,17 M24,30 C22,25 26,21 24,15 M30,32 C28,27 32,23 30,17" />
+</vector>
