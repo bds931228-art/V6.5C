@@ -108,7 +108,8 @@ private fun SpatialGlassCockpit(
     onToggleMusicPlay: () -> Unit,
     onSelectCity: (String) -> Unit,
     onOpenAddCity: () -> Unit,
-    onImportMbtiles: () -> Unit
+    onImportMbtiles: () -> Unit,
+    style: Int = 0 // 0 spatial glass, 1 diagonal split, 2 cinematic horizon
 ) {
     val bg = palette.textPrimary.let { if (it.red > 0.5f) Color(0xFF101A28) else Color(0xFFEEF1F5) }
     val ar = state.isArabic
@@ -225,8 +226,7 @@ private fun ClassicGaugesCockpit(
     onToggleDropdown: (ActiveDropdown) -> Unit,
     onSelectCity: (String) -> Unit,
     onOpenAddCity: () -> Unit,
-    onImportMbtiles: () -> Unit,
-    style: Int = 0 // 0 spatial glass, 1 diagonal split, 2 cinematic horizon
+    onImportMbtiles: () -> Unit
 ) {
     val metrics = LocalCockpitMetrics.current
     var leftWidget by remember { mutableStateOf(ClassicLeftWidget.CLOCK) }
